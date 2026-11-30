@@ -1,0 +1,75 @@
+{
+  "konyvek": [
+    {
+      "id": "1",
+      "title": "A Gyűrűk Ura",
+      "author": "J. R. R. Tolkien",
+      "year": 1954,
+      "category": "Fantasy",
+      "isAvailable": true,
+      "rating": 4.9,
+      "coverColor": "#2E8B57"
+    },
+    {
+      "id": "2",
+      "title": "Harry Potter és a bölcsek köve",
+      "author": "J. K. Rowling",
+      "year": 1997,
+      "category": "Fantasy",
+      "isAvailable": "on",
+      "rating": 4.8,
+      "coverColor": "#4169E1"
+    },
+    {
+      "id": "3",
+      "title": "1985",
+      "author": "George Orwell",
+      "year": 1949,
+      "category": "Sci-fi",
+      "isAvailable": true,
+      "rating": 4.7,
+      "coverColor": "#B22222"
+    },
+    {
+      "id": "4",
+      "title": "A kis herceg",
+      "author": "Antoine de Saint-Exupéry",
+      "year": 1943,
+      "category": "Mese",
+      "isAvailable": true,
+      "rating": 4.9,
+      "coverColor": "#FFD700"
+    },
+    {
+      "id": "5",
+      "title": "Az alkimista",
+      "author": "Paulo Coelho",
+      "year": 1988,
+      "category": "Regény",
+      "isAvailable": false,
+      "rating": 4.5,
+      "coverColor": "#DAA520"
+    },
+    {
+      "id": "6",
+      "title": "Dűne",
+      "author": "Frank Herbert",
+      "year": 1965,
+      "category": "Sci-fi",
+      "isAvailable": true,
+      "rating": 4.8,
+      "coverColor": "#CD853F"
+    },
+    {
+      "title": "Pál utcai fiúk",
+      "author": "Molnár Ferenc",
+      "year": 0,
+      "category": "Regény",
+      "isAvailable": false,
+      "rating": 4.8,
+      "coverColor": "#567ab3",
+      "id": "xAj8n3ke4vQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
